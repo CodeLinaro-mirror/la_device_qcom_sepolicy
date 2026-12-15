@@ -14,5 +14,4 @@
     vendor_qesdk_service
     vendor_qcc_authmgr_app
     vendor_qcc_netstat_app
-    vendor_qcc_lmtp_app
-    system_display_prime_shader_prop))
+    vendor_qcc_lmtp_app))

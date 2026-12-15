@@ -4,5 +4,4 @@
 (type new_objects)
 (typeattribute new_objects)
 (typeattributeset new_objects
-  ( new_objects
-    system_display_prime_shader_prop))
+  ( new_objects))

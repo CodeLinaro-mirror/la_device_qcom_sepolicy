@@ -6,5 +6,4 @@
 (typeattributeset new_objects
   ( new_objects
     vendor_afp_prop
-    qsguard
-    system_display_prime_shader_prop))
+    qsguard))
